@@ -12,7 +12,7 @@ catalog:
   'lefthook': ^2.1.12
   'lint-staged': ^16.4.0
   'oxfmt': ^0.80.0
-  'oxlint': ^1.82.0
+  'oxlint': ^1.96.0
   'react': ^19.2.0
   'react-dom': ^19.2.0
   'tailwindcss': ^4.2.0
